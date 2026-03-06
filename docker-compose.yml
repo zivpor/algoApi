@@ -1,0 +1,10 @@
+services:
+  algo-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - TESSERACT_PATH=/usr/bin/tesseract
+    volumes:
+      - .:/app
+    restart: always
